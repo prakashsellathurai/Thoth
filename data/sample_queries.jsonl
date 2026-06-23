@@ -1,0 +1,6 @@
+{"query": "What is RAG and how does it work?", "relevant_ids": ["data/demo/introduction.md-0", "data/demo/introduction.md-1", "data/demo/introduction.md-2"]}
+{"query": "How does Elasticsearch support vector search?", "relevant_ids": ["data/demo/elasticsearch_setup.md-0", "data/demo/elasticsearch_setup.md-1"]}
+{"query": "What metrics are used for search quality evaluation?", "relevant_ids": ["data/demo/evaluation.md-0", "data/demo/evaluation.md-1"]}
+{"query": "What is nDCG and how is it calculated?", "relevant_ids": ["data/demo/evaluation.md-1"]}
+{"query": "What is Cross-Encoder reranking?", "relevant_ids": ["data/demo/reranking.md-0", "data/demo/reranking.md-1", "data/demo/reranking.md-2"]}
+{"query": "How does hybrid search combine BM25 and vector search?", "relevant_ids": ["data/demo/introduction.md-3", "data/demo/elasticsearch_setup.md-3"]}
