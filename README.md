@@ -1,4 +1,6 @@
-# Thoth — Enterprise RAG Search Engine
+# Thoth
+
+> Demo vibe coded project to learn search relevancy
 
 Hybrid search engine combining **BM25 + vector search** (Elasticsearch dense_vector), reranked with **CrossEncoder**, and integrated with **GPT-4o** for RAG. Evaluated with **nDCG, MRR, and Precision@k**.
 
